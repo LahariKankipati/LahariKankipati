@@ -18,4 +18,4 @@ Python | Machine Learning | LLMs | FastAPI | Docker | Git
 - AI System Architectures
 
 ## Connect With Me
-LinkedIn: https://www.linkedin.com/in/jhansi-pothula-078808389/
+LinkedIn: https://www.linkedin.com/in/laharikankipati/
